@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "3D print calendar",
+        "description": "Choose your printer from the Bambu Lab integration. Prints from the recorded history (as far back as the recorder keeps it) are added right away.",
+        "data": {
+          "device_id": "Printer"
+        }
+      }
+    },
+    "error": {
+      "not_a_printer": "This device has no print status entity. Choose the printer itself, not the AMS."
+    },
+    "abort": {
+      "already_configured": "Already configured.",
+      "single_instance_allowed": "Already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "prints_month": {
+        "name": "Prints this month"
+      },
+      "hours_month": {
+        "name": "Print hours this month"
+      },
+      "filament_month": {
+        "name": "Filament this month"
+      },
+      "filament_total": {
+        "name": "Filament total"
+      },
+      "last_print": {
+        "name": "Last print"
+      }
+    }
+  }
+}

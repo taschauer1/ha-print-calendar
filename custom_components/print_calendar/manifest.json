@@ -1,0 +1,15 @@
+{
+  "domain": "print_calendar",
+  "name": "3D print calendar",
+  "after_dependencies": ["bambu_lab", "recorder"],
+  "codeowners": ["@taschauer1"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/taschauer1/ha-print-calendar",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/taschauer1/ha-print-calendar/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

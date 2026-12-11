@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "3D-Druck-Kalender",
+        "description": "Drucker aus der Bambu-Lab-Integration. Drucke aus dem aufgezeichneten Verlauf (so weit der Recorder zurückreicht) werden gleich übernommen.",
+        "data": {
+          "device_id": "Drucker"
+        }
+      }
+    },
+    "error": {
+      "not_a_printer": "Dieses Gerät hat keinen Druckstatus. Den Drucker selbst wählen, nicht das AMS."
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet.",
+      "single_instance_allowed": "Bereits eingerichtet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "prints_month": {
+        "name": "Drucke diesen Monat"
+      },
+      "hours_month": {
+        "name": "Druckstunden diesen Monat"
+      },
+      "filament_month": {
+        "name": "Filament diesen Monat"
+      },
+      "filament_total": {
+        "name": "Filament gesamt"
+      },
+      "last_print": {
+        "name": "Letzter Druck"
+      }
+    }
+  }
+}
